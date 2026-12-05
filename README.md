@@ -152,3 +152,5 @@ I build useful software and enjoy turning ambitious ideas into working products.
 ⭐ From **Sunil Fulwariya** · built with code, AI &amp; a little chaos 😎
 
 </div>
+
+<img src="footer.svg" width="100%" alt="footer"/>
