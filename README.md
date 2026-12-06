@@ -1,3 +1,6 @@
+<table width="100%">
+<tr>
+<td>
 <div align="center">
 
 <img src="header.svg" alt="Sunil Fulwariya" width="100%"/>
@@ -143,3 +146,7 @@ I build useful software and enjoy turning ambitious ideas into working products.
 ⭐ From **Sunil Fulwariya** · built with code, AI &amp; a little chaos 😎
 
 </div>
+
+</td>
+</tr>
+</table>
