@@ -24,15 +24,7 @@
 ## ⚡ whoami
 
 ```ts
-const sunil: Developer = {
-  name:      "Sunil Fulwariya",
-  role:      "Web developer in training",
-  education: "BCA (1st year), Dezyne École College, Ajmer",
-  location:  "Ajmer, Rajasthan, India",
-  currently: "learning Operating Systems, C and web development",
-  stack:     ["HTML5", "CSS3", "C", "Git", "GitHub", "Canva"],
-  mantra:    "Make useful things, then make them delightful 🚀",
-};
+<img src="whoami.svg" alt="whoami" width="100%"/>
 ```
 
 > Seekhna kabhi band nahi karna, bas build karte raho.
