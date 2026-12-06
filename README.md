@@ -102,24 +102,15 @@
 </div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
-<h2 align="center">🤝 Let's Build Something Meaningful</h2>
-
 <div align="center">
 
-I build useful software and enjoy turning ambitious ideas into working products.
+<img src="contact.svg" alt="Let's Build Something Meaningful" width="100%"/>
 
-<br/>
-
-<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="Portfolio"/></a>
-<a href="mailto:sunilfulwariya078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-22ffb0?style=for-the-badge&labelColor=22ffb0&logoColor=black" alt="Email"/></a>
-<a href="https://www.linkedin.com/in/sunil-fulwariya-2880ba426/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn"/></a>
-
-<br/><br/>
-
-⭐ From **Sunil Fulwariya** · built with code, AI &amp; a little chaos 😎
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
+<a href="mailto:sunilfulwariya078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
+<a href="https://www.linkedin.com/in/sunil-fulwariya/"><img src="https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&logo=linkedin&logoColor=22d3ee"/></a>
 
 </div>
-
 </td>
 </tr>
 </table>
