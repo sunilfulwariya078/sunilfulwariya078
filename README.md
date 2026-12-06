@@ -1,114 +1,152 @@
 <div align="center">
 
-<!-- Header card -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:0891b2,100:7c3aed&height=190&section=header&text=Sunil%20Fulwariya&fontSize=52&fontColor=22d3ee&animation=fadeIn&fontAlignY=38&desc=BCA%20Student%20%C2%B7%20Aspiring%20Software%20Developer&descSize=18&descAlignY=60" alt="Sunil Fulwariya header" width="100%"/>
+<img src="header.svg" alt="Sunil Fulwariya" width="100%"/>
 
-**@YOUR_GITHUB_USERNAME**
+<a href="https://github.com/sunilfulwariya078">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=24&pause=1200&color=7DF9FF&center=true&vCenter=true&width=760&height=60&lines=Web+Developer+in+Training;BCA+Student+%7C+Ajmer%2C+India;Learning+today%2C+building+tomorrow" alt="tagline" />
+</a>
 
-*"Consistency beats talent. One commit at a time."*
+<br/>
+
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="Portfolio"/></a>
+<a href="#-assignments"><img src="https://img.shields.io/badge/ASSIGNMENTS-22ffb0?style=for-the-badge&labelColor=22ffb0&logoColor=black" alt="Assignments"/></a>
+<a href="#-lets-build-something-meaningful"><img src="https://img.shields.io/badge/CONTACT-4fd8ff?style=for-the-badge&labelColor=4fd8ff" alt="Contact"/></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=sunilfulwariya078&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" alt="views"/>
+<img src="https://img.shields.io/github/followers/sunilfulwariya078?style=for-the-badge&label=FOLLOWERS&color=22ffb0&labelColor=22ffb0&logoColor=black" alt="followers"/>
+
+<img src="divider.svg" width="100%"/>
+
+</div>
+
+## ⚡ whoami
+
+```ts
+const sunil: Developer = {
+  name:      "Sunil Fulwariya",
+  role:      "Web developer in training",
+  education: "BCA (1st year), Dezyne École College, Ajmer",
+  location:  "Ajmer, Rajasthan, India",
+  currently: "learning Operating Systems, C and web development",
+  stack:     ["HTML5", "CSS3", "C", "Git", "GitHub", "Canva"],
+  mantra:    "Make useful things, then make them delightful 🚀",
+};
+```
+
+> Seekhna kabhi band nahi karna, bas build karte raho.
+>
+> **Collaborations welcome when they are meaningful** 🤝
+
+<div align="center"><img src="divider.svg" width="100%"/></div>
+
+## ⚔️ Tech Arsenal
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=html,css,c,git,github,vscode&perline=6" alt="icons"/>
+
+<br/><br/>
+
+🌐 **Web Development** · 🧠 **Core CS** · 🎨 **Design**
+
+<br/>
 
 <img src="https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=22d3ee" alt="C"/>
 <img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=22d3ee" alt="Java"/>
 <img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=22d3ee" alt="Python"/>
 <img src="https://img.shields.io/badge/HTML%2FCSS-0f172a?style=for-the-badge&logo=html5&logoColor=22d3ee" alt="HTML/CSS"/>
 
-**Sunil Fulwariya** · BCA student
-
-[GitHub](https://github.com/YOUR_GITHUB_USERNAME) · [LinkedIn](https://linkedin.com/in/YOUR_LINKEDIN) · [Email](mailto:YOUR_EMAIL)
+<img src="divider.svg" width="100%"/>
 
 </div>
+
+## 📚 Currently Learning
+
+| Subject | Status | Notes |
+|---|---|---|
+| 🖥️ Operating Systems | ![](https://img.shields.io/badge/Unit_1-In_Progress-22ffb0?style=flat-square) | Simple Hinglish notes |
+| 💻 C Programming | ![](https://img.shields.io/badge/BCA-Active-4fd8ff?style=flat-square) | Core programming basics |
+| 🌐 HTML and CSS | ![](https://img.shields.io/badge/Building-Active-7c3aed?style=flat-square) | 12 assignments done |
+| 🧰 Git and GitHub | ![](https://img.shields.io/badge/Daily-Practice-22ffb0?style=flat-square) | Commits, Pages, README |
+
+<div align="center"><img src="divider.svg" width="100%"/></div>
+
+## 🚀 Projects
+
+| # | Project | What it does | Tech | Links |
+|:-:|---|---|---|---|
+| 1 | **Portfolio** | Meri personal portfolio website | `HTML` `CSS` | [`LIVE`](https://sunilfulwariya078.github.io/Portfolio/) · [`CODE`](https://github.com/sunilfulwariya078/Portfolio) |
+| 2 | **My Assignments** | BCA ke 12 web design assignments ek jagah | `HTML` `CSS` | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/) · [`CODE`](https://github.com/sunilfulwariya078/My-Assignment) |
+| 3 | **Shri Ganpati Fashion** | Men's party wear aur ethnic wear store, English aur Hindi me | `HTML` `CSS` `JS` | [`LIVE`](https://sunilfulwariya078.github.io/Shri-Ganpati-Fashion/) · [`CODE`](https://github.com/sunilfulwariya078/Shri-Ganpati-Fashion) |
+
+<div align="center"><img src="divider.svg" width="100%"/></div>
+
+## 📝 Assignments
+
+[**Saare assignments ek jagah dekho →**](https://sunilfulwariya078.github.io/My-Assignment/)
+
+<details open>
+<summary><b>🌐 HTML and CSS (12 assignments)</b></summary>
+<br/>
+
+| # | Assignment | Link |
+|:-:|---|---|
+| 1 | Background Image | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-1/index.html) |
+| 2 | News Page | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-2/index.html) |
+| 3 | Flex Box | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-3/index.html) |
+| 4 | Dynamic Gallery | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-4/index.html) |
+| 5 | Profile UI/UX | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-5/index.html) |
+| 6 | Navigation Bar | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-6/index.html) |
+| 7 | Iframe | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-7/index.html) |
+| 8 | HTML Table | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-8/index.html) |
+| 9 | Box Model | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-9/index.html) |
+| 10 | Login / Signup | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-10/index.html) |
+| 11 | CSS Animation | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-11/index.html) |
+| 12 | Pushkar Website | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-12/index.html) |
+
+</details>
+
+<div align="center"><img src="divider.svg" width="100%"/></div>
+
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=sunilfulwariya078&hide_border=true&background=0a0618&ring=22ffb0&fire=7c5cff&currStreakLabel=4fd8ff&sideLabels=e6e6ff&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af&border=7c5cff" alt="streak"/>
+
+<br/><br/>
+
+<img src="https://ghchart.rshah.org/22ffb0/sunilfulwariya078" width="95%" alt="contribution calendar"/>
+
+<img src="divider.svg" width="100%"/>
+
+</div>
+
+## 🏆 Beyond the Code
+
+- 🧠 **Profile signal:** roz kuch naya seekhna aur commit karna
+- 🚀 **Builder energy:** 3 live websites aur 12 assignments GitHub Pages pe
+- ⭐ **Learning signal:** BCA ke saath HTML, CSS, C, OS aur Git
+- 🟣 **Open to:** interesting collaborations and useful products
+
+<div align="center"><img src="divider.svg" width="100%"/></div>
+
+<h2 align="center">🤝 Let's Build Something Meaningful</h2>
+
+<div align="center">
+
+I build useful software and enjoy turning ambitious ideas into working products.
 
 <br/>
 
-<details open>
-<summary><h2>📌 Top projects</h2></summary>
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="Portfolio"/></a>
+<a href="mailto:sunilfulwariya078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-22ffb0?style=for-the-badge&labelColor=22ffb0&logoColor=black" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/sunil-fulwariya-2880ba426/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&labelColor=0A66C2" alt="LinkedIn"/></a>
 
-```bash
-$ ./projects.sh --all
-```
+<br/><br/>
 
-| Project | Description | Tech | Link |
-|---|---|---|---|
-| **project-one** | Short description of what it does | `Python` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/project-one) |
-| **project-two** | Short description of what it does | `Java` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/project-two) |
-| **project-three** | Short description of what it does | `HTML` `CSS` `JS` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/project-three) |
-| **project-four** | Short description of what it does | `C` | [Repo](https://github.com/YOUR_GITHUB_USERNAME/project-four) |
-
-<!-- Auto pinned repo cards (optional) -->
-<a href="https://github.com/YOUR_GITHUB_USERNAME/project-one"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=project-one&theme=tokyonight&hide_border=true" alt="project-one"/></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME/project-two"><img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR_GITHUB_USERNAME&repo=project-two&theme=tokyonight&hide_border=true" alt="project-two"/></a>
-
-</details>
-
-<details>
-<summary><h2>🧰 Stack</h2></summary>
-
-**Languages**
-
-![C](https://img.shields.io/badge/C-0f172a?style=flat-square&logo=c&logoColor=22d3ee)
-![C++](https://img.shields.io/badge/C++-0f172a?style=flat-square&logo=cplusplus&logoColor=22d3ee)
-![Java](https://img.shields.io/badge/Java-0f172a?style=flat-square&logo=openjdk&logoColor=22d3ee)
-![Python](https://img.shields.io/badge/Python-0f172a?style=flat-square&logo=python&logoColor=22d3ee)
-![JavaScript](https://img.shields.io/badge/JavaScript-0f172a?style=flat-square&logo=javascript&logoColor=22d3ee)
-
-**Web**
-
-![HTML5](https://img.shields.io/badge/HTML5-0f172a?style=flat-square&logo=html5&logoColor=22d3ee)
-![CSS3](https://img.shields.io/badge/CSS3-0f172a?style=flat-square&logo=css3&logoColor=22d3ee)
-
-**Tools**
-
-![Git](https://img.shields.io/badge/Git-0f172a?style=flat-square&logo=git&logoColor=22d3ee)
-![GitHub](https://img.shields.io/badge/GitHub-0f172a?style=flat-square&logo=github&logoColor=22d3ee)
-![VS Code](https://img.shields.io/badge/VS_Code-0f172a?style=flat-square&logo=visualstudiocode&logoColor=22d3ee)
-![Linux](https://img.shields.io/badge/Linux-0f172a?style=flat-square&logo=linux&logoColor=22d3ee)
-
-**Currently learning**
-
-- Operating Systems (processes, scheduling, memory management)
-- Data Structures & Algorithms
-- DBMS and Web Development
-
-</details>
-
-<details>
-<summary><h2>📊 By the numbers</h2></summary>
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&title_color=22d3ee&icon_color=7c3aed" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true&title_color=22d3ee" alt="Top languages"/>
-
-</div>
-
-</details>
-
-<details>
-<summary><h2>🔥 Contribution activity</h2></summary>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_GITHUB_USERNAME&theme=tokyo-night&hide_border=true&area=true" alt="Contribution graph" width="100%"/>
-
-</div>
-
-</details>
-
-<details>
-<summary><h2>📬 Contact</h2></summary>
-
-- 📧 Email: [YOUR_EMAIL](mailto:YOUR_EMAIL)
-- 💼 LinkedIn: [YOUR_LINKEDIN](https://linkedin.com/in/YOUR_LINKEDIN)
-- 🐙 GitHub: [@YOUR_GITHUB_USERNAME](https://github.com/YOUR_GITHUB_USERNAME)
-
-Open to internships, collaboration and open-source contributions. Say hi! 👋
-
-</details>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:0891b2,100:0f2027&height=100&section=footer" width="100%" alt="footer"/>
+⭐ From **Sunil Fulwariya** · built with code, AI &amp; a little chaos 😎
 
 </div>
