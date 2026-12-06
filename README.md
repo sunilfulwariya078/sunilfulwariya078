@@ -59,27 +59,22 @@
 
 <img src="assignments.svg" alt="Assignments" width="100%"/>
 
-<br/>
-
-<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/VIEW%20ALL%20ASSIGNMENTS-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
-
-<br/><br/>
-
-<a href="LINK_1"><img src="https://img.shields.io/badge/01-BACKGROUND%20IMAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_2"><img src="https://img.shields.io/badge/02-NEWS%20PAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_3"><img src="https://img.shields.io/badge/03-FLEX%20BOX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_4"><img src="https://img.shields.io/badge/04-DYNAMIC%20GALLERY-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_5"><img src="https://img.shields.io/badge/05-PROFILE%20UI%2FUX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_6"><img src="https://img.shields.io/badge/06-NAVIGATION%20BAR-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_7"><img src="https://img.shields.io/badge/07-IFRAME-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_8"><img src="https://img.shields.io/badge/08-HTML%20TABLE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_9"><img src="https://img.shields.io/badge/09-BOX%20MODEL-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_10"><img src="https://img.shields.io/badge/10-LOGIN%20%2F%20SIGNUP-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_11"><img src="https://img.shields.io/badge/11-CSS%20ANIMATION-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
-<a href="LINK_12"><img src="https://img.shields.io/badge/12-PUSHKAR%20WEBSITE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/"><img src="https://img.shields.io/badge/VIEW%20ALL%20ASSIGNMENTS%20%E2%86%92-0f172a?style=for-the-badge&labelColor=0f172a"/></a>
+<p></p>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-1/index.html"><img src="https://img.shields.io/badge/01-BACKGROUND%20IMAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-2/index.html"><img src="https://img.shields.io/badge/02-NEWS%20PAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-3/index.html"><img src="https://img.shields.io/badge/03-FLEX%20BOX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-4/index.html"><img src="https://img.shields.io/badge/04-DYNAMIC%20GALLERY-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-5/index.html"><img src="https://img.shields.io/badge/05-PROFILE%20UI%2FUX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-6/index.html"><img src="https://img.shields.io/badge/06-NAVIGATION%20BAR-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-7/index.html"><img src="https://img.shields.io/badge/07-IFRAME-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-8/index.html"><img src="https://img.shields.io/badge/08-HTML%20TABLE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-9/index.html"><img src="https://img.shields.io/badge/09-BOX%20MODEL-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-10/index.html"><img src="https://img.shields.io/badge/10-LOGIN%20%2F%20SIGNUP-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-11/index.html"><img src="https://img.shields.io/badge/11-CSS%20ANIMATION-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-12/index.html"><img src="https://img.shields.io/badge/12-PUSHKAR%20WEBSITE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
 
 </div>
-
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
 ## 📊 GitHub Stats
