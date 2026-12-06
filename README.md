@@ -42,7 +42,7 @@
 
 <h3>🛠️ Tools</h3>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=4" alt="Tools"/>
-<img src="https://img.shields.io/badge/Canva-0f172a?style=for-the-badge&logo=canva&logoColor=22d3ee"/>
+<!-- <img src="https://img.shields.io/badge/Canva-0f172a?style=for-the-badge&logo=canva&logoColor=22d3ee"/> -->
 
 <h3>🧠 Core CS (BCA Subjects)</h3>
 <img src="https://img.shields.io/badge/Operating%20Systems-0f172a?style=for-the-badge&logoColor=22d3ee"/>
