@@ -31,19 +31,26 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=html,css,c,git,github,vscode&perline=6" alt="icons"/>
+<h3>💻 Languages</h3>
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python&perline=4" alt="Languages"/>
 
-<br/><br/>
+<h3>🌐 Web Development</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js&perline=3" alt="Web"/>
 
-🌐 **Web Development** · 🧠 **Core CS** · 🎨 **Design**
+<h3>🗄️ Database</h3>
+<img src="https://skillicons.dev/icons?i=mysql&perline=1" alt="Database"/>
 
-<br/>
+<h3>🛠️ Tools</h3>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=4" alt="Tools"/>
+<img src="https://img.shields.io/badge/Canva-0f172a?style=for-the-badge&logo=canva&logoColor=22d3ee"/>
 
-<img src="https://img.shields.io/badge/C-0f172a?style=for-the-badge&logo=c&logoColor=22d3ee" alt="C"/>
-<img src="https://img.shields.io/badge/Java-0f172a?style=for-the-badge&logo=openjdk&logoColor=22d3ee" alt="Java"/>
-<img src="https://img.shields.io/badge/Python-0f172a?style=for-the-badge&logo=python&logoColor=22d3ee" alt="Python"/>
-<img src="https://img.shields.io/badge/HTML%2FCSS-0f172a?style=for-the-badge&logo=html5&logoColor=22d3ee" alt="HTML/CSS"/>
+<h3>🧠 Core CS (BCA Subjects)</h3>
+<img src="https://img.shields.io/badge/Operating%20Systems-0f172a?style=for-the-badge&logoColor=22d3ee"/>
+<img src="https://img.shields.io/badge/Data%20Structures-0f172a?style=for-the-badge&logoColor=22d3ee"/>
+<img src="https://img.shields.io/badge/DBMS-0f172a?style=for-the-badge&logoColor=22d3ee"/>
+<img src="https://img.shields.io/badge/Computer%20Networks-0f172a?style=for-the-badge&logoColor=22d3ee"/>
 
+</div>
 <img src="divider.svg" width="100%"/>
 
 </div>
