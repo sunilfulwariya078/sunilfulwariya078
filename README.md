@@ -8,14 +8,16 @@
 
 <br/>
 
-<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-7c3aed?style=for-the-badge&labelColor=7c3aed" alt="Portfolio"/></a>
-<a href="#-assignments"><img src="https://img.shields.io/badge/ASSIGNMENTS-22ffb0?style=for-the-badge&labelColor=22ffb0&logoColor=black" alt="Assignments"/></a>
-<a href="#-lets-build-something-meaningful"><img src="https://img.shields.io/badge/CONTACT-4fd8ff?style=for-the-badge&labelColor=4fd8ff" alt="Contact"/></a>
+<!-- Nav buttons -->
+<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
+<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/ASSIGNMENTS-0f172a?style=for-the-badge&logo=googleclassroom&logoColor=22d3ee"/></a>
+<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/CONTACT-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=sunilfulwariya078&label=PROFILE+VIEWS&color=7c3aed&style=for-the-badge" alt="views"/>
-<img src="https://img.shields.io/github/followers/sunilfulwariya078?style=for-the-badge&label=FOLLOWERS&color=22ffb0&labelColor=22ffb0&logoColor=black" alt="followers"/>
+<!-- Counters -->
+<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&label=FOLLOWERS&labelColor=0f172a&color=0f172a&logo=github&logoColor=22d3ee" alt="Followers"/>
 
 <img src="divider.svg" width="100%"/>
 
