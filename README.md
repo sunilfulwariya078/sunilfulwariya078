@@ -84,27 +84,22 @@
 </div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
-## 📊 GitHub Stats
+
 
 <div align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=sunilfulwariya078&hide_border=true&background=0a0618&ring=22ffb0&fire=7c5cff&currStreakLabel=4fd8ff&sideLabels=e6e6ff&currStreakNum=ffffff&sideNums=ffffff&dates=9ca3af&border=7c5cff" alt="streak"/>
+<img src="https://streak-stats.demolab.com/?user=sunilfulwariya078&background=0D1117&border=30363D&stroke=30363D&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=E6EDF3&dates=8B949E&border_radius=14" alt="GitHub streak"/>
 
-<br/><br/>
+<p></p>
 
-<img src="https://ghchart.rshah.org/22ffb0/sunilfulwariya078" width="95%" alt="contribution calendar"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sunilfulwariya078&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=E6EDF3&border_radius=14" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilfulwariya078&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E6EDF3&border_radius=14" alt="Top languages"/>
 
-<img src="divider.svg" width="100%"/>
+<p></p>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sunilfulwariya078&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&title_color=22D3EE" alt="Contribution graph" width="100%"/>
 
 </div>
-
-## 🏆 Beyond the Code
-
-- 🧠 **Profile signal:** roz kuch naya seekhna aur commit karna
-- 🚀 **Builder energy:** 3 live websites aur 12 assignments GitHub Pages pe
-- ⭐ **Learning signal:** BCA ke saath HTML, CSS, C, OS aur Git
-- 🟣 **Open to:** interesting collaborations and useful products
-
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
 <h2 align="center">🤝 Let's Build Something Meaningful</h2>
