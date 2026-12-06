@@ -9,15 +9,15 @@
 <br/>
 
 <!-- Nav buttons -->
-<a href="https://YOUR_PORTFOLIO_LINK"><img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
-<a href="https://github.com/YOUR_GITHUB_USERNAME?tab=repositories"><img src="https://img.shields.io/badge/ASSIGNMENTS-0f172a?style=for-the-badge&logo=googleclassroom&logoColor=22d3ee"/></a>
-<a href="mailto:YOUR_EMAIL"><img src="https://img.shields.io/badge/CONTACT-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
+<a href="https://github.com/sunilfulwariya078?tab=repositories"><img src="https://img.shields.io/badge/ASSIGNMENTS-0f172a?style=for-the-badge&logo=googleclassroom&logoColor=22d3ee"/></a>
+<a href="mailto:sunilfulwariya078@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
 
 <br/><br/>
 
 <!-- Counters -->
-<img src="https://komarev.com/ghpvc/?username=sunil-fulwariya&label=PROFILE+VIEWS&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/sunil-fulwariya?style=for-the-badge&label=FOLLOWERS&labelColor=0f172a&color=0f172a&logo=github&logoColor=22d3ee" alt="Followers"/>
+<img src="https://komarev.com/ghpvc/?username=sunilfulwariya078&label=PROFILE+VIEWS&base=114&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/sunilfulwariya078?style=for-the-badge&label=FOLLOWERS&labelColor=0f172a&color=0f172a&logo=github&logoColor=22d3ee" alt="Followers"/>
 <img src="divider.svg" width="100%"/>
 
 </div>
