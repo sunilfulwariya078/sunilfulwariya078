@@ -30,7 +30,6 @@
 
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
-## ⚔️ Tech Arsenal
 
 <div align="center">
 
