@@ -45,7 +45,7 @@
 </div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
-## 🚀 Projects
+
 
 <div align="center">
 
