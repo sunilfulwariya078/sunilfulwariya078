@@ -13,7 +13,7 @@
 <a href="https://github.com/sunilfulwariya078?tab=repositories"><img src="https://img.shields.io/badge/ASSIGNMENTS-0f172a?style=for-the-badge&logo=googleclassroom&logoColor=22d3ee"/></a>
 <a href="mailto:sunilfulwariya078@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
 
-<br/><br/>
+<br/>
 
 <!-- Counters -->
 <img src="https://komarev.com/ghpvc/?username=sunilfulwariya078&label=PROFILE+VIEWS&base=114&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
