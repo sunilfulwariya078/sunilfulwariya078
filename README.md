@@ -55,30 +55,30 @@
 
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
-## 📝 Assignments
+<div align="center">
 
-[**Saare assignments ek jagah dekho →**](https://sunilfulwariya078.github.io/My-Assignment/)
+<img src="assignments.svg" alt="Assignments" width="100%"/>
 
-<details open>
-<summary><b>🌐 HTML and CSS (12 assignments)</b></summary>
 <br/>
 
-| # | Assignment | Link |
-|:-:|---|---|
-| 1 | Background Image | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-1/index.html) |
-| 2 | News Page | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-2/index.html) |
-| 3 | Flex Box | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-3/index.html) |
-| 4 | Dynamic Gallery | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-4/index.html) |
-| 5 | Profile UI/UX | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-5/index.html) |
-| 6 | Navigation Bar | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-6/index.html) |
-| 7 | Iframe | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-7/index.html) |
-| 8 | HTML Table | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-8/index.html) |
-| 9 | Box Model | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-9/index.html) |
-| 10 | Login / Signup | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-10/index.html) |
-| 11 | CSS Animation | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-11/index.html) |
-| 12 | Pushkar Website | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-12/index.html) |
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/VIEW%20ALL%20ASSIGNMENTS-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
 
-</details>
+<br/><br/>
+
+<a href="LINK_1"><img src="https://img.shields.io/badge/01-BACKGROUND%20IMAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_2"><img src="https://img.shields.io/badge/02-NEWS%20PAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_3"><img src="https://img.shields.io/badge/03-FLEX%20BOX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_4"><img src="https://img.shields.io/badge/04-DYNAMIC%20GALLERY-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_5"><img src="https://img.shields.io/badge/05-PROFILE%20UI%2FUX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_6"><img src="https://img.shields.io/badge/06-NAVIGATION%20BAR-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_7"><img src="https://img.shields.io/badge/07-IFRAME-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_8"><img src="https://img.shields.io/badge/08-HTML%20TABLE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_9"><img src="https://img.shields.io/badge/09-BOX%20MODEL-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_10"><img src="https://img.shields.io/badge/10-LOGIN%20%2F%20SIGNUP-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_11"><img src="https://img.shields.io/badge/11-CSS%20ANIMATION-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="LINK_12"><img src="https://img.shields.io/badge/12-PUSHKAR%20WEBSITE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+
+</div>
 
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
