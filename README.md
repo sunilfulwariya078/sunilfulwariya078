@@ -47,12 +47,19 @@
 
 ## 🚀 Projects
 
-| # | Project | What it does | Tech | Links |
-|:-:|---|---|---|---|
-| 1 | **Portfolio** | Meri personal portfolio website | `HTML` `CSS` | [`LIVE`](https://sunilfulwariya078.github.io/Portfolio/) · [`CODE`](https://github.com/sunilfulwariya078/Portfolio) |
-| 2 | **My Assignments** | BCA ke 12 web design assignments ek jagah | `HTML` `CSS` | [`LIVE`](https://sunilfulwariya078.github.io/My-Assignment/) · [`CODE`](https://github.com/sunilfulwariya078/My-Assignment) |
-| 3 | **Shri Ganpati Fashion** | Men's party wear aur ethnic wear store, English aur Hindi me | `HTML` `CSS` `JS` | [`LIVE`](https://sunilfulwariya078.github.io/Shri-Ganpati-Fashion/) · [`CODE`](https://github.com/sunilfulwariya078/Shri-Ganpati-Fashion) |
+<div align="center">
 
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="project-1.svg" alt="Portfolio" width="100%"/></a>
+
+<a href="https://sunilfulwariya078.github.io/My-Assignment/"><img src="project-2.svg" alt="My Assignments" width="100%"/></a>
+
+<a href="https://sunilfulwariya078.github.io/Shri-Ganpati-Fashion/"><img src="project-3.svg" alt="Shri Ganpati Fashion" width="100%"/></a>
+
+<a href="https://github.com/sunilfulwariya078/Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-CODE-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
+<a href="https://github.com/sunilfulwariya078/My-Assignment"><img src="https://img.shields.io/badge/ASSIGNMENTS-CODE-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
+<a href="https://github.com/sunilfulwariya078/Shri-Ganpati-Fashion"><img src="https://img.shields.io/badge/GANPATI%20FASHION-CODE-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
+
+</div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
 <div align="center">
