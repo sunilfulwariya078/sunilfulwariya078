@@ -82,13 +82,22 @@
 <a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-12/index.html"><img src="https://img.shields.io/badge/12-PUSHKAR%20WEBSITE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
 
 </div>
-<div align="center"><img src="divider.svg" width="100%"/></div>
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=...
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=...
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com/?user=sunilfulwariya078&background=0D1117&border=30363D&stroke=30363D&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=E6EDF3&dates=8B949E&border_radius=14" alt="GitHub streak"/>
+
+<p></p>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=sunilfulwariya078&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=E6EDF3&border_radius=14" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilfulwariya078&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E6EDF3&border_radius=14" alt="Top languages"/>
 
 <p></p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sunilfulwariya078&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&title_color=22D3EE" alt="Contribution graph" width="100%"/>
+
+</div>
 
 </div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
