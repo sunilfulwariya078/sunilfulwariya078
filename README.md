@@ -84,14 +84,6 @@
 </div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
-
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com/?user=sunilfulwariya078&background=0D1117&border=30363D&stroke=30363D&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=E6EDF3&dates=8B949E&border_radius=14" alt="GitHub streak"/>
-
-
-
 <p></p>
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=sunilfulwariya078&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&title_color=22D3EE" alt="Contribution graph" width="100%"/>
