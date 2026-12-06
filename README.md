@@ -34,15 +34,11 @@
 
 <div align="center">
 
-<h3>💻 Languages</h3>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python&perline=4" alt="Languages"/>
+<img src="tech-arsenal.svg" alt="Tech Arsenal" width="100%"/>
 
-<h3>🌐 Web Development</h3>
-<img src="https://skillicons.dev/icons?i=html,css,js&perline=3" alt="Web"/>
+<img src="divider.svg" alt="divider" width="100%"/>
 
-<h3>🗄️ Database</h3>
-<img src="https://skillicons.dev/icons?i=mysql&perline=1" alt="Database"/>
-
+</div>
 <h3>🛠️ Tools</h3>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,linux&perline=4" alt="Tools"/>
 <!-- <img src="https://img.shields.io/badge/Canva-0f172a?style=for-the-badge&logo=canva&logoColor=22d3ee"/> -->
