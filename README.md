@@ -18,9 +18,9 @@
 <!-- Counters -->
 <img src="https://komarev.com/ghpvc/?username=sunilfulwariya078&label=PROFILE+VIEWS&base=114&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/sunilfulwariya078?style=for-the-badge&label=FOLLOWERS&labelColor=0f172a&color=0f172a&logo=github&logoColor=22d3ee" alt="Followers"/>
-<img src="divider.svg" width="100%"/>
 
 </div>
+<img src="divider.svg" width="100%"/>
 
 <img src="whoami.svg" alt="About me" width="100%"/>
 > Seekhna kabhi band nahi karna, bas build karte raho.
