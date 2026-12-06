@@ -54,15 +54,11 @@
 
 <!-- </div> -->
 
-## 📚 Currently Learning
+<div align="center">
 
-| Subject | Status | Notes |
-|---|---|---|
-| 🖥️ Operating Systems | ![](https://img.shields.io/badge/Unit_1-In_Progress-22ffb0?style=flat-square) | Simple Hinglish notes |
-| 💻 C Programming | ![](https://img.shields.io/badge/BCA-Active-4fd8ff?style=flat-square) | Core programming basics |
-| 🌐 HTML and CSS | ![](https://img.shields.io/badge/Building-Active-7c3aed?style=flat-square) | 12 assignments done |
-| 🧰 Git and GitHub | ![](https://img.shields.io/badge/Daily-Practice-22ffb0?style=flat-square) | Commits, Pages, README |
+<img src="currently-learning.svg" alt="Currently Learning" width="100%"/>
 
+</div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
 ## 🚀 Projects
