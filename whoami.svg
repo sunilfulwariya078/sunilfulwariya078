@@ -15,8 +15,8 @@
 <circle cx="24" cy="21" r="6" fill="#ff5f56"/>
 <circle cx="46" cy="21" r="6" fill="#ffbd2e"/>
 <circle cx="68" cy="21" r="6" fill="#27c93f"/>
-<text x="331.5" y="26" fill="#8b949e" font-size="13" text-anchor="middle">sunil@ajmer: ~ whoami</text>
-<text x="34" y="64" font-size="15" fill="#22d3ee">❯ <tspan fill="#e6edf3">whoami</tspan></text>
+<text x="331.5" y="26" fill="#8b949e" font-size="13" text-anchor="middle">sunil Fulwariya</text>
+<text x="34" y="64" font-size="15" fill="#22d3ee">❯ <tspan fill="#e6edf3">About-me</tspan></text>
 <g clip-path="url(#c0)"><text x="34" y="92" font-size="15" xml:space="preserve" style="white-space:pre"><tspan fill="#ffa657">const</tspan><tspan fill="#e6edf3"> sunil</tspan><tspan fill="#e6edf3">: Developer = {</tspan></text></g>
 <g clip-path="url(#c1)"><text x="34" y="118" font-size="15" xml:space="preserve" style="white-space:pre"><tspan fill="#79c0ff">  name:      </tspan><tspan fill="#a5d6ff">&quot;Sunil Fulwariya&quot;</tspan><tspan fill="#e6edf3">,</tspan></text></g>
 <g clip-path="url(#c2)"><text x="34" y="144" font-size="15" xml:space="preserve" style="white-space:pre"><tspan fill="#79c0ff">  role:      </tspan><tspan fill="#a5d6ff">&quot;Web developer in training&quot;</tspan><tspan fill="#e6edf3">,</tspan></text></g>
