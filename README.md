@@ -16,9 +16,8 @@
 <br/><br/>
 
 <!-- Counters -->
-<img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&label=PROFILE+VIEWS&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&label=FOLLOWERS&labelColor=0f172a&color=0f172a&logo=github&logoColor=22d3ee" alt="Followers"/>
-
+<img src="https://komarev.com/ghpvc/?username=sunil-fulwariya&label=PROFILE+VIEWS&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/sunil-fulwariya?style=for-the-badge&label=FOLLOWERS&labelColor=0f172a&color=0f172a&logo=github&logoColor=22d3ee" alt="Followers"/>
 <img src="divider.svg" width="100%"/>
 
 </div>
