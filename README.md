@@ -21,11 +21,6 @@
 
 </div>
 
-## ⚡ whoami
-
-```ts
-
-```
 <img src="whoami.svg" alt="About me" width="100%"/>
 > Seekhna kabhi band nahi karna, bas build karte raho.
 >
