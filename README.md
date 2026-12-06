@@ -24,9 +24,9 @@
 ## ⚡ whoami
 
 ```ts
-<img src="whoami.svg" alt="whoami" width="100%"/>
-```
 
+```
+<img src="whoami.svg" alt="whoami" width="100%"/>
 > Seekhna kabhi band nahi karna, bas build karte raho.
 >
 > **Collaborations welcome when they are meaningful** 🤝
