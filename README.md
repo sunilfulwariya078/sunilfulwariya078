@@ -52,7 +52,7 @@
 <!-- </div> --> --> -->
 <!-- <img src="divider.svg" width="100%"/> -->
 
-</div>
+<!-- </div> -->
 
 ## 📚 Currently Learning
 
