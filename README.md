@@ -83,6 +83,8 @@
 
 </div>
 <div align="center"><img src="divider.svg" width="100%"/></div>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=...
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=...
 
 <p></p>
 
