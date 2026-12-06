@@ -50,7 +50,7 @@
 <img src="https://img.shields.io/badge/Computer%20Networks-0f172a?style=for-the-badge&logoColor=22d3ee"/> -->
 
 <!-- </div> --> --> -->
-<img src="divider.svg" width="100%"/>
+<!-- <img src="divider.svg" width="100%"/> -->
 
 </div>
 
