@@ -23,9 +23,7 @@
 </div>
 
 <img src="about-me.svg" alt="About me" width="100%"/>
-> Seekhna kabhi band nahi karna, bas build karte raho.
->
-> **Collaborations welcome when they are meaningful** 🤝
+
 
 <div align="center"><img src="divider.svg" width="100%"/></div>
 
