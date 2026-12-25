@@ -1,186 +1,116 @@
-&#x20;\<div align="center">
+<table width="100%">
+<tr>
+<td>
+<div align="center">
 
-\<!-- HERO BANNER -->
+<img src="header.svg" alt="Sunil Fulwariya" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:064e3b,35:065f46,70:047857,100:0e7490&height=240&section=header&text=SUNIL%20FULWARIYA&fontSize=48&fontColor=dcfce7&fontAlignY=43&desc=WEB%20DEVELOPER%20%7C%20BCA%20STUDENT&descSize=17&descAlignY=65](https://capsule-render.vercel.app/api?type=rect\&color=0:064e3b,35:065f46,70:047857,100:0e7490\&height=240\&section=header\&text=SUNIL%20FULWARIYA\&fontSize=48\&fontColor=dcfce7\&fontAlignY=43\&desc=WEB%20DEVELOPER%20%7C%20BCA%20STUDENT\&descSize=17\&descAlignY=65)" width="100%"/>
+<a href="https://github.com/sunilfulwariya078">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=500&size=24&pause=1200&color=7DF9FF&center=true&vCenter=true&width=760&height=60&lines=Web+Developer+in+Training;BCA+Student+%7C+Ajmer%2C+India;Learning+today%2C+building+tomorrow" alt="tagline" />
+</a>
 
-# Sunil Fulwariya
+<br/>
 
-### Frontend Developer & Creative Learner
+<!-- Nav buttons -->
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
+<a href="https://github.com/sunilfulwariya078?tab=repositories"><img src="https://img.shields.io/badge/ASSIGNMENTS-0f172a?style=for-the-badge&logo=googleclassroom&logoColor=22d3ee"/></a>
+<a href="mailto:sunilfulwariya078@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
 
-*Learning, creating and building digital experiences.*
+<br/>
 
-\<img src="[https://komarev.com/ghpvc/?username=sunilfulwariya078&label=PROFILE%20VIEWS&color=047857&style=flat-square](https://komarev.com/ghpvc/?username=sunilfulwariya078\&label=PROFILE%20VIEWS\&color=047857\&style=flat-square)" />
+<!-- Counters -->
+<img src="https://komarev.com/ghpvc/?username=sunilfulwariya078&label=PROFILE+VIEWS&base=114&style=for-the-badge&color=0f172a&labelColor=0f172a" alt="Profile views"/>
+<img src="https://img.shields.io/github/followers/sunilfulwariya078?style=for-the-badge&label=FOLLOWERS&labelColor=0f172a&color=0f172a&logo=github&logoColor=22d3ee" alt="Followers"/>
+<img src="divider.svg" width="100%"/>
 
-\<br/>
+</div>
 
-\<a href="[https://github.com/sunilfulwariya078](https://github.com/sunilfulwariya078)">GitHub\</a> ·
-\<a href="[https://sunilfulwariya078.github.io/Portfolio/](https://sunilfulwariya078.github.io/Portfolio/)">Website\</a> ·
-\<a href="[https://www.linkedin.com/in/sunil-fulwariya](https://www.linkedin.com/in/sunil-fulwariya)">LinkedIn\</a>
+<img src="about-me.svg" alt="About me" width="100%"/>
 
-\</div>
 
----
+<div align="center"><img src="divider.svg" width="100%"/></div>
 
-## Profile Overview
 
-\<div align="center">
+<div align="center">
 
-| Followers | Repositories | Stars | Contributions |
-| :-------: | :----------: | :---: | :-----------: |
-|           |              |       |               |
+<img src="tech-arsenal.svg" alt="Tech Arsenal" width="100%"/>
 
-\</div>
+<img src="divider.svg" alt="divider" width="100%"/>
 
-## About Me
+<div align="center">
 
-```yaml
-name: Sunil Fulwariya
-username: sunilfulwariya078
-education: BCA Student
-college: Dezyne École College, Ajmer
-role: Web Developer
-location: Rajasthan, India
+<img src="currently-learning.svg" alt="Currently Learning" width="100%"/>
 
-currently_learning:
-  - C Programming
-  - HTML5
-  - CSS3
-  - Web Development
+</div>
+<div align="center"><img src="divider.svg" width="100%"/></div>
 
-interests:
-  - Frontend Development
-  - Creative Web Design
-  - Programming
-  - Building Projects
-```
 
----
 
-## Featured Work
+<div align="center">
 
-\<div align="center">
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="project-1.svg" alt="Portfolio" width="100%"/></a>
 
-\<a href="[https://sunilfulwariya078.github.io/Portfolio/](https://sunilfulwariya078.github.io/Portfolio/)">
-\<img src="[https://github-readme-stats.vercel.app/api/pin/?username=sunilfulwariya078&repo=Portfolio&theme=transparent&bg_color=0d1117&title_color=6ee7b7&text_color=d1fae5&icon_color=34d399&border_color=047857](https://github-readme-stats.vercel.app/api/pin/?username=sunilfulwariya078\&repo=Portfolio\&theme=transparent\&bg_color=0d1117\&title_color=6ee7b7\&text_color=d1fae5\&icon_color=34d399\&border_color=047857)" width="85%"/>
-\</a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/"><img src="project-2.svg" alt="My Assignments" width="100%"/></a>
 
-\</div>
+<a href="https://sunilfulwariya078.github.io/Shri-Ganpati-Fashion/"><img src="project-3.svg" alt="Shri Ganpati Fashion" width="100%"/></a>
 
-### Personal Portfolio
+<a href="https://github.com/sunilfulwariya078/Portfolio"><img src="https://img.shields.io/badge/PORTFOLIO-CODE-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
+<a href="https://github.com/sunilfulwariya078/My-Assignment"><img src="https://img.shields.io/badge/ASSIGNMENTS-CODE-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
+<a href="https://github.com/sunilfulwariya078/Shri-Ganpati-Fashion"><img src="https://img.shields.io/badge/GANPATI%20FASHION-CODE-0f172a?style=for-the-badge&logo=github&logoColor=22d3ee"/></a>
 
-My personal portfolio website showcasing my web design work, skills and projects.
+</div>
+<div align="center"><img src="divider.svg" width="100%"/></div>
 
-**Technologies:** HTML · CSS
+<div align="center">
 
-[View Portfolio →](https://sunilfulwariya078.github.io/Portfolio/)
+<img src="assignments.svg" alt="Assignments" width="100%"/>
 
----
+<a href="https://sunilfulwariya078.github.io/My-Assignment/"><img src="https://img.shields.io/badge/VIEW%20ALL%20ASSIGNMENTS%20%E2%86%92-0f172a?style=for-the-badge&labelColor=0f172a"/></a>
+<p></p>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-1/index.html"><img src="https://img.shields.io/badge/01-BACKGROUND%20IMAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-2/index.html"><img src="https://img.shields.io/badge/02-NEWS%20PAGE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-3/index.html"><img src="https://img.shields.io/badge/03-FLEX%20BOX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-4/index.html"><img src="https://img.shields.io/badge/04-DYNAMIC%20GALLERY-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-5/index.html"><img src="https://img.shields.io/badge/05-PROFILE%20UI%2FUX-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-6/index.html"><img src="https://img.shields.io/badge/06-NAVIGATION%20BAR-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-7/index.html"><img src="https://img.shields.io/badge/07-IFRAME-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-8/index.html"><img src="https://img.shields.io/badge/08-HTML%20TABLE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-9/index.html"><img src="https://img.shields.io/badge/09-BOX%20MODEL-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-10/index.html"><img src="https://img.shields.io/badge/10-LOGIN%20%2F%20SIGNUP-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-11/index.html"><img src="https://img.shields.io/badge/11-CSS%20ANIMATION-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
+<a href="https://sunilfulwariya078.github.io/My-Assignment/assignment/SUNIL%20ASSIGNMENT-12/index.html"><img src="https://img.shields.io/badge/12-PUSHKAR%20WEBSITE-0f172a?style=for-the-badge&labelColor=0891b2"/></a>
 
-## Selected Work
+</div>
 
-\<table width="100%">
-\<tr>
-\<td width="33%" valign="top">
+<div align="center"><img src="divider.svg" width="100%"/></div>
 
-### Portfolio
+<div align="center">
 
-A personal website showcasing my work and skills.
+<img src="https://streak-stats.demolab.com/?user=sunilfulwariya078&background=0D1117&border=30363D&stroke=30363D&ring=22D3EE&fire=A78BFA&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=22D3EE&sideLabels=E6EDF3&dates=8B949E&border_radius=14" alt="GitHub streak"/>
 
-**HTML · CSS**
+<p></p>
 
-[Explore Project →](https://github.com/sunilfulwariya078/Portfolio)
+<!-- <img height="170" src="https://github-readme-stats.vercel.app/api?username=sunilfulwariya078&show_icons=true&hide_border=true&bg_color=0D1117&title_color=22D3EE&icon_color=A78BFA&text_color=E6EDF3&border_radius=14" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sunilfulwariya078&layout=compact&hide_border=true&bg_color=0D1117&title_color=22D3EE&text_color=E6EDF3&border_radius=14" alt="Top languages"/> -->
 
-\</td>
-\<td width="33%" valign="top">
+<p></p>
 
-### My Assignment
+<!-- <img src="https://github-readme-activity-graph.vercel.app/graph?username=sunilfulwariya078&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&title_color=22D3EE" alt="Contribution graph" width="100%"/> -->
 
-A collection of my programming assignments and practical work.
+</div>
 
-**C · HTML · CSS**
+</div>
+<div align="center"><img src="divider.svg" width="100%"/></div>
 
-[Explore Project →](https://github.com/sunilfulwariya078/My-Assignment)
+<div align="center">
 
-\</td>
-\<td width="33%" valign="top">
+<img src="contact.svg" alt="Let's Build Something Meaningful" width="100%"/>
 
-### Shri Ganpati Fashion
+<a href="https://sunilfulwariya078.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0f172a?style=for-the-badge&logo=githubpages&logoColor=22d3ee"/></a>
+<a href="mailto:sunilfulwariya078@gmail.com"><img src="https://img.shields.io/badge/EMAIL-0f172a?style=for-the-badge&logo=gmail&logoColor=22d3ee"/></a>
+<a href="https://www.linkedin.com/in/sunil-fulwariya/"><img src="https://img.shields.io/badge/LINKEDIN-0f172a?style=for-the-badge&logo=linkedin&logoColor=22d3ee"/></a>
 
-A fashion website project with multiple pages and creative designs.
-
-**HTML · CSS**
-
-[Explore Project →](https://github.com/sunilfulwariya078/Shri-Ganpati-Fashion)
-
-\</td>
-\</tr>
-\</table>
-
----
-
-## Profile Signal
-
-\<div align="center">
-
-\<img src="[https://github-readme-stats.vercel.app/api?username=sunilfulwariya078&show_icons=true&hide_border=true&bg_color=0d1117&title_color=6ee7b7&icon_color=34d399&text_color=e2e8f0&include_all_commits=true](https://github-readme-stats.vercel.app/api?username=sunilfulwariya078\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=6ee7b7\&icon_color=34d399\&text_color=e2e8f0\&include_all_commits=true)" width="100%"/>
-
-\<br/>
-
-\<img src="[https://github-readme-streak-stats.herokuapp.com/?user=sunilfulwariya078&hide_border=true&background=0d1117&ring=34d399&fire=34d399&currStreakLabel=6ee7b7&sideLabels=e2e8f0&dates=94a3b8](https://github-readme-streak-stats.herokuapp.com/?user=sunilfulwariya078\&hide_border=true\&background=0d1117\&ring=34d399\&fire=34d399\&currStreakLabel=6ee7b7\&sideLabels=e2e8f0\&dates=94a3b8)" width="100%"/>
-
-\</div>
-
----
-
-## Stack
-
-### Language Stack
-
-\<div align="center">
-
-\<img src="[https://skillicons.dev/icons?i=html,css,c,git,github,vscode&theme=dark](https://skillicons.dev/icons?i=html,css,c,git,github,vscode\&theme=dark)" />
-
-\<br/>\<br/>
-
-| Technology    | Level    |
-| :------------ | :------- |
-| HTML5         | Learning |
-| CSS3          | Learning |
-| C Programming | Learning |
-| Git & GitHub  | Learning |
-| VS Code       | Using    |
-
-\</div>
-
----
-
-## Activity
-
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=sunilfulwariya078&bg_color=0d1117&color=6ee7b7&line=10b981&point=ffffff&area=true&area_color=065f46&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=sunilfulwariya078\&bg_color=0d1117\&color=6ee7b7\&line=10b981\&point=ffffff\&area=true\&area_color=065f46\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%"/>
-
-\</div>
-
----
-
-## Let's Build Something
-
-\<div align="center">
-
-### Have an idea? Let's connect and create something amazing!
-
-\<a href="[https://github.com/sunilfulwariya078](https://github.com/sunilfulwariya078)"> \<img src="[https://img.shields.io/badge/GitHub-Profile-064e3b?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Profile-064e3b?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
-
-\<a href="[https://www.linkedin.com/in/sunil-fulwariya](https://www.linkedin.com/in/sunil-fulwariya)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-047857?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-047857?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
-
-\<a href="[https://sunilfulwariya078.github.io/Portfolio/](https://sunilfulwariya078.github.io/Portfolio/)"> \<img src="[https://img.shields.io/badge/Portfolio-Visit-065f46?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-Visit-065f46?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
-
-\<br/>\<br/>
-
-**BUILD · CREATE · LEARN · REPEAT**
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:064e3b,50:047857,100:0e7490&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:064e3b,50:047857,100:0e7490\&height=120\&section=footer)" width="100%"/>
-
-\</div>
+</div>
+</td>
+</tr>
+</table>
