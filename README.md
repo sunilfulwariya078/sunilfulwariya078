@@ -1,9 +1,6 @@
 <table width="100%">
 <tr>
 <td>
-  <p align="center">
-  <img src="header.svg" width="100%" alt="Sunil Fulwariya">
-</p>
 <div align="center">
 
 <img src="header.svg" alt="Sunil Fulwariya" width="100%"/>
